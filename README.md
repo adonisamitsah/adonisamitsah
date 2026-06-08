@@ -18,7 +18,7 @@ I am currently preparing for PhD applications in **Business Analytics / Accounti
 | Category | Expertise |
 | :--- | :--- |
 | **Domain Knowledge** | Financial Reporting, Auditing, Variance Analysis, UK/International Tax |
-| **Automation Tech** | JavaScript (Google Apps Script), PHP, SQL, HTML/CSS |
+| **Automation Tech** | JavaScript (Google Apps Script), PHP, SQL, HTML/CSS, R Script |
 | **Data Analytics** | Advanced Excel (VBA), Power BI, SAP/ERP Ecosystems |
 
 
